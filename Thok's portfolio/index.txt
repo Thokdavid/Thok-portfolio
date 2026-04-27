@@ -1,0 +1,148 @@
+Thok David - Web Developer from Addis ababa, Ethiopia.
+
+
+
+#---------- HEADER ----------#
+
+Thok David
+
+aria-label = Toggle Menu
+
+<ion-icon name="menu-outline"></ion-icon>
+<ion-icon name="close-outline"></ion-icon>
+
+Home
+About
+Portfolio
+Skills
+Contact
+Blog
+
+Download CV
+
+
+
+#---------- HERO ----------#
+
+Thok David
+
+An aspiring Software Developer and Graphics designer from Addis ababa,
+
+I craft digital experiences that live at the intersection of design and code. i spend most of my time building and creating real life projects, websites, web-apps,  android apps and graphics
+
+Get a Quote
+
+About Me
+
+
+
+#---------- ABOUT ----------#
+
+Thok David a Developer and Designer
+
+I build Websites, Apps, Graphics and Logos..
+I'm freelancer Software developer and graphics designer, specializing in building modern Ui interfaces
+websites and web applications. i'm a Frontend developer to building accessible perfect interfaces,
+I build high-performance naath-tech dashboards with react, Flutter, android studio and Node.js
+
+View Portfolio
+
+
+
+#---------- PORTFOLIO ----------#
+
+Portfolio
+
+My Amazing Works
+
+This are my real life projects and what i've built so far, here you go
+
+Mobile-apps and web apps
+
+View Project 
+<ion-icon name="arrow-forward"></ion-icon>
+
+Details
+
+
+
+#---------- SKILLS ----------#
+
+My Skills
+
+I Develop Skills Regularly
+
+These are my Skills but not only these
+
+CSS
+85%
+
+HTML
+85%
+
+Photoshop
+90%
+
+Node.JavaScript
+70%
+
+React
+65%
+
+JavaScript
+75%
+
+
+
+#---------- CONTACT ----------#
+
+Drop Me a Line
+
+placeholder = Name
+
+placeholder = Email
+
+placeholder = Message
+
+Submit Message
+
+<ion-icon name="location"></ion-icon>
+Address
+72 area, Addis ababa, Ethiopia
+
+<ion-icon name="mail"></ion-icon>
+Email
+thokdavid00@gmail.com
+
+<ion-icon name="call"></ion-icon>
+Phone
++251-900-546
+
+
+
+#---------- BLOG ----------#
+
+Latest News
+
+Checkout My Recent Blogs
+
+This are my works and how i use to do my job,
+
+Web Development
+
+Thok David Says when the musics over turn off the light
+
+
+
+#---------- FOOTER ----------#
+
+&copy; 2026 code with thok. All Rights Reseverd
+
+Terms & Condition 
+Privacy Policy
+
+
+
+#---------- BACK TO TOP ----------#
+
+BACK TOP
