@@ -30,10 +30,10 @@
   --space-cadet: hsl(243, 23%, 18%);
   --fiery-rose: hsl(353, 83%, 65%);
   --klein-blue: hsl(230, 80%, 39%);
-  --bluetiful: hsl(222, 88%, 55%);
+  --beautiful: hsl(222, 88%, 55%);
   --glaucous: hsl(230, 52%, 63%);
   --manatee: hsl(254, 7%, 65%);
-  --rufous: hsl(2, 85%, 35%);
+  --ruinous: hsl(2, 85%, 35%);
   --black: hsl(0, 0%, 0%);
   --white: hsl(0, 0%, 100%);
 
@@ -536,7 +536,7 @@ textarea.contact-input {
 }
 
 .btn-submit {
-  background-color: var(--minion-yellow);
+  background-color: var(--orange-soda);
   color: var(--white);
   font-family: var(--ff-barlow);
   font-size: var(--fs-5);

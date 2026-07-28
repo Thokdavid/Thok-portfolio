@@ -1,4 +1,4 @@
-Thok David - Web Developer from Addis ababa, Ethiopia.
+Thok David - Web Developer from Addis Ababa, Ethiopia.
 
 
 
@@ -26,9 +26,9 @@ Download CV
 
 Thok David
 
-An aspiring Software Developer and Graphics designer from Addis ababa,
+An aspiring Software Developer and Graphics designer from Addis Ababa,
 
-I craft digital experiences that live at the intersection of design and code. i spend most of my time building and creating real life projects, websites, web-apps,  android apps and graphics
+I craft digital experiences that live at the intersection of design and code. I spend most of my time building and creating real life projects, websites, web-apps,  android apps and graphics
 
 Get a Quote
 
@@ -40,10 +40,10 @@ About Me
 
 Thok David a Developer and Designer
 
-I build Websites, Apps, Graphics and Logos..
+I build Websites, Apps, Graphics and Logos
 I'm freelancer Software developer and graphics designer, specializing in building modern Ui interfaces
-websites and web applications. i'm a Frontend developer to building accessible perfect interfaces,
-I build high-performance naath-tech dashboards with react, Flutter, android studio and Node.js
+websites and web applications. I'm a Frontend developer to building accessible perfect interfaces,
+I build high-performance Naath-tech dashboards with react, Flutter, android studio and Node.js
 
 View Portfolio
 
@@ -55,7 +55,7 @@ Portfolio
 
 My Amazing Works
 
-This are my real life projects and what i've built so far, here you go
+These are my real life projects and what I've built so far, here you go
 
 Mobile-apps and web apps
 
@@ -108,7 +108,7 @@ Submit Message
 
 <ion-icon name="location"></ion-icon>
 Address
-72 area, Addis ababa, Ethiopia
+72 area, Addis Ababa, Ethiopia
 
 <ion-icon name="mail"></ion-icon>
 Email
@@ -126,17 +126,17 @@ Latest News
 
 Checkout My Recent Blogs
 
-This are my works and how i use to do my job,
+These are my works and how I use to do my job,
 
 Web Development
 
-Thok David Says when the musics over turn off the light
+Thok David Says when the musics overturn off the light
 
 
 
 #---------- FOOTER ----------#
 
-&copy; 2026 code with thok. All Rights Reseverd
+&copy; 2026 code with thok. All Rights Reserved
 
 Terms & Condition 
 Privacy Policy
